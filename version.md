@@ -16,4 +16,10 @@ version：1.0.3
 
 Add support for SHF2GY camera module.
 
+#### 2026-12-10
+
+version：1.0.4
+
+Add support for SG8-AR0820C-G2A camera module.
+
 
